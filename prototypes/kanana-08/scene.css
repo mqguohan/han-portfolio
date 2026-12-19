@@ -1,0 +1,108 @@
+#community {
+  overflow: clip;
+  background: #f9f8ed;
+}
+#community header { min-height: 5rem; }
+#community .community-paper {
+  position: relative;
+  max-width: 1600px;
+  margin-inline: auto;
+  isolation: isolate;
+}
+#community img {
+  position: absolute;
+  inset: auto;
+  height: auto;
+  display: block;
+  transform: translate(var(--dx, 0), var(--dy, 0)) rotate(var(--angle, 0deg)) scale(var(--scale, 1));
+}
+#community .letters { position: relative; aspect-ratio: 100 / 52; }
+#community .invitation { left: 5%; top: 4%; width: 26%; }
+#community .artists { left: 2%; top: 37%; width: 47%; --angle: -4deg; }
+#community .street { left: 12%; top: 64%; width: 20%; --angle: 3deg; }
+#community .students { left: 37%; top: 10%; width: 22%; --angle: 5deg; }
+#community .talk { left: 42%; top: 43%; width: 20%; }
+#community .letter { left: 65%; top: 19%; width: 29%; --angle: -3deg; }
+#community .network { left: 61%; top: 7%; width: 37%; --angle: -3deg; }
+#community .mail { right: 0; top: 24%; width: 23%; }
+
+#community .workshop {
+  position: relative;
+  background: #efefed;
+  display: grid;
+  grid-template-columns: 38% 55%;
+  padding-block: 6% 12%;
+}
+#community .playbill { position: relative; align-self: start; aspect-ratio: 1 / 1.24; }
+#community .journey { left: 8%; top: 0; width: 55%; }
+#community .year { top: 38%; width: 15%; left: 71%; }
+#community .costume { top: -24%; width: 26%; left: 63%; }
+#community .heading { left: 13%; width: 74%; bottom: 9%; }
+#community .poster { top: 0; right: 0; width: 14%; }
+#community .activities { position: relative; align-self: center; }
+#community .activities div {
+  display: flex;
+  gap: 2%;
+  align-items: flex-start;
+  margin-block: 6%;
+}
+#community .activities img { position: static; width: 77%; }
+#community .activities .bloom { width: 10%; }
+#community .activities div:nth-child(even) { translate: 7% 0; }
+#community .activities .craft { width: 65%; }
+#community .activities .bookmarks { width: 69%; }
+#community .garden {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  position: relative;
+  margin-top: -6%;
+  background: #efefed;
+  z-index: 1;
+}
+#community .garden img { position: static; flex: none; width: 22%; transform-origin: bottom; }
+#community .garden .shoots { width: 15%; }
+#community .garden .tree { width: 16%; margin-top: -22%; clip-path: inset(0 0 28%); margin-bottom: -8.35%; }
+#community .garden img:last-child { scale: -1 1; }
+#community .outreach {
+  position: relative;
+  aspect-ratio: 100 / 59;
+  background: #ffea88;
+}
+#community .influence { left: 5%; top: 9%; width: 33%; --angle: -4deg; }
+#community .crowd { left: 33%; top: 29%; width: 21%; }
+#community .connection { left: 46%; top: 6%; width: 48%; --angle: 2deg; }
+#community .slices { right: 8%; top: 43%; width: 21%; --angle: 5deg; }
+#community .truck { width: 60%; left: 10%; bottom: 4%; }
+
+@media (max-width: 700px) {
+  #community header { min-height: 4rem; }
+  #community .letters { aspect-ratio: 100 / 132; }
+  #community .invitation { left: 6%; top: 1%; width: 53%; }
+  #community .artists { width: 96%; top: 26%; }
+  #community .street { width: 32%; top: 47%; left: 3%; }
+  #community .students { width: 36%; left: 24%; top: 52%; }
+  #community .talk { width: 41%; top: 68%; left: 8%; }
+  #community .network { width: 53%; left: 47%; top: 43%; }
+  #community .letter { width: 42%; top: 49%; left: 56%; }
+  #community .mail { width: 43%; top: 54%; }
+  #community .workshop { display: block; padding-bottom: 20%; }
+  #community .playbill { width: 67%; margin-left: 6%; }
+  #community .poster { width: 27%; }
+  #community .activities { margin: 0 8% 0 4%; }
+  #community .activities div { margin-block: 11%; }
+  #community .activities img { width: 89%; }
+  #community .activities .craft { width: 73%; }
+  #community .activities .bookmarks { width: 81%; }
+  #community .activities div:nth-child(even) { translate: 4% 0; }
+  #community .garden img { width: 34%; }
+  #community .garden .shoots { width: 24%; }
+  #community .garden .tree { width: 24%; margin-bottom: -12.52%; margin-top: -35%; }
+  #community .garden img:nth-child(4), #community .garden img:nth-child(5) { display: none; }
+  #community .outreach { aspect-ratio: 100 / 137; }
+  #community .influence { width: 54%; top: 5%; }
+  #community .crowd { width: 35%; left: 60%; top: 11%; }
+  #community .connection { width: 74%; left: 17%; top: 29%; }
+  #community .slices { width: 24%; right: 3%; top: 53%; }
+  #community .truck { width: 91%; left: 3%; bottom: 2%; }
+}

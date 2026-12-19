@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KANANA — Interactive Visual Story</title>
+  <link rel="stylesheet" href="prototypes/kanana-story.css">
+  <script defer src="prototypes/kanana-story.js"></script>
+  <link rel="stylesheet" href="prototypes/kanana-04/scene.css">
+  <script defer src="prototypes/kanana-04/scene.js"></script>
+  <link rel="stylesheet" href="prototypes/kanana-05/scene.css">
+  <script defer src="prototypes/kanana-05/scene.js"></script>
+  <link rel="stylesheet" href="prototypes/kanana-08/scene.css">
+  <script defer src="prototypes/kanana-08/scene.js"></script>
+</head>
+<body>
+  <section id="welcome" class="essay" aria-label="KANANA, scene 01">
+    <div class="cover">
+      <img class="mark" src="prototypes/kanana-01/assets/mark.png" width="1355" height="613" alt="KANANA 合成大香蕉" fetchpriority="high"decoding="async">
+      <img class="credits" src="prototypes/kanana-01/assets/credits.png" width="478" height="174" alt="普兰忒之母 郭含 Hannah Guo, 香大蕉销冠 郭玮瑛 Gloria Guo, 荒地大贝斯 顾智鑫 Incendere Gu, 卡车香蕉人 岳欣芷 Ally Yue" decoding="async">
+    </div>
+    <header><strong>KANANA</strong><span>01 &nbsp; / &nbsp; Welcome to KANANA</span></header>
+    <div class="intro">
+      <h2 data-enter="0 22">Who are we?<br>KANANA Synthetic Banana Company</h2>
+      <div class="mission">
+        <figure data-enter="-34 25">
+          <img class="empathy" src="prototypes/kanana-01/assets/empathy.png" width="450" height="359" alt="A haloed banana and a broken heart" decoding="async">
+          <figcaption>We are enthusiastic humans<br>who have empathized with bananas and decided to take action to protect them</figcaption>
+        </figure>
+        <figure data-enter="0 48 .09">
+          <img class="conversations" src="prototypes/kanana-01/assets/conversations.png" width="466" height="438" alt="Conversations, experiments and connections" decoding="async">
+          <figcaption>We are committed to spreading through creativity<br>Social experiments, real conversations, multiple links<br>Preventing the banana extinction crisis and maintaining banana species diversity</figcaption>
+        </figure>
+        <figure data-enter="32 18 .17">
+          <img class="diversity" src="prototypes/kanana-01/assets/diversity.png" width="456" height="349" alt="Corn, potatoes, peppers and beans" decoding="async">
+          <figcaption>But bananas are not our destination,<br>We hope to use bananas as the incision,<br>Explore more future possibilities for maintaining species diversity</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="crisis" class="essay" aria-label="KANANA, scene 02">
+    <header><strong>KANANA</strong><span>02 &nbsp; / &nbsp; The Banana Crisis</span></header>
+    <div class="montage processing" data-assembly>
+      <img class="species" src="prototypes/kanana-02/assets/species.png" width="808" height="788" alt="A diverse selection of bananas in front of the Musa species list" loading="lazy" decoding="async" data-enter="-52 10">
+      <img class="factory" src="prototypes/kanana-02/assets/factory.png" width="444" height="788" alt="An arrow through a factory" loading="lazy" decoding="async" data-enter="0 38 .10">
+      <img class="crisis" src="prototypes/kanana-02/assets/crisis.png" width="766" height="788" alt="Banana Crisis — identical bananas leave the factory" loading="lazy" decoding="async" data-enter="55 0 .21">
+    </div>
+    <div class="pathology">
+      <div>
+        <img class="microscope" src="prototypes/kanana-02/assets/microscope.png" width="522" height="596" alt="Panama disease — microscopy and a section of a diseased plant" loading="lazy" decoding="async" data-enter="-20 18">
+        <p data-enter="0 18">Panama disease (or Fusarium wilt) is a plant disease that infects banana plants (Musa spp.). It is a wilting disease caused by the fungus Fusarium oxysporum f. sp. cubense (Foc). The pathogen is resistant to fungicides and its control is limited to phytosanitary measures.</p>
+      </div>
+      <img class="plantation" src="prototypes/kanana-02/assets/plantation.jpg" width="708" height="848" alt="A red X crosses out rows of bananas over a plantation" loading="lazy" decoding="async" data-enter="35 0">
+      <p data-enter="0 24">During the 1950s, an outbreak of Panama disease almost wiped out commercial Gros Michel banana production. The Gros Michel banana was the dominant cultivar of bananas, and Fusarium wilt inflicted enormous costs and forced producers to switch to other, disease-resistant cultivars.<br><br>Since the 2010s, a new outbreak of Panama disease caused by the strain Tropical Race 4 (TR4) has threatened the production of the Cavendish banana, today's most popular cultivar.</p>
+    </div>
+    <div class="spread" data-assembly>
+      <img class="north" src="prototypes/kanana-02/assets/north.jpg" width="1828" height="368" alt="The global distribution of Panama disease" loading="lazy" decoding="async" data-enter="0 -12">
+      <img class="dying" src="prototypes/kanana-02/assets/dying.jpg" width="1828" height="258" alt="Banana Dying" loading="lazy" decoding="async" data-enter="0 0 .14 wipe">
+      <img class="south" src="prototypes/kanana-02/assets/south.jpg" width="1828" height="366" alt="Map key — R1 and R2, TR4, R1, R2 TR4" loading="lazy" decoding="async" data-enter="0 14 .22">
+    </div>
+  </section>
+
+  <section id="supply" class="essay" aria-label="KANANA, scene 03">
+    <header><strong>KANANA</strong><span>03 &nbsp; / &nbsp; From Farm to Shelf</span></header>
+    <div class="chain">
+      <div class="forward">
+        <div data-enter="-28 12 0">
+          <p><b>speak with farmers</b>Through chat with real banana farmers, we learned about their difficulties like temp, soil, and skills</p>
+          <figure><img class="fields" src="prototypes/kanana-03/assets/fields.png" width="213" height="183" alt="" loading="lazy" decoding="async"><figcaption>fields</figcaption></figure>
+          <p><b>Technical problem</b>Long maturity, excessive growth<b>Climatic problem</b>Insufficient illumination, low temperature</p>
+        </div>
+        <div data-enter="-28 12 0.06">
+          <p><b>Online info inquiry</b>Querying info of banana products. Minor banana products charged high fees during transportation</p>
+          <figure><img class="freight" src="prototypes/kanana-03/assets/freight.png" width="203" height="142" alt="" loading="lazy" decoding="async"><figcaption>transpor&shy;tation</figcaption></figure>
+          <p><b>Policy</b>Minor bananas do not counts to subsidy<b>Transportation</b>standardized · Unable to intervene in big markets</p>
+        </div>
+        <div data-enter="-28 12 0.12">
+          <p><b>Offline multipeople-E</b>Experiment with 15 participants and a week. We learned dilema of shops when purchasing bananas</p>
+          <figure><img class="cart" src="prototypes/kanana-03/assets/cart.png" width="207" height="145" alt="" loading="lazy" decoding="async"><figcaption>Selling terminals</figcaption></figure>
+          <p><b>Market</b>Lack in market · Niche banana location<b>Channel</b>Lack of stable and reliable procure channels</p>
+        </div>
+        <div data-enter="-28 12 0.18">
+          <p><b>User Interviews</b>From consumers, we learned that niche bananas are unknown to the public, and reluctant to spend money trying.</p>
+          <figure><img class="bag" src="prototypes/kanana-03/assets/bag.png" width="173" height="157" alt="" loading="lazy" decoding="async"><figcaption>Consumer</figcaption></figure>
+          <p><b>Awareness</b>No awareness of niche bananas<b>Chance</b>high cost trying niche bananas</p>
+        </div>
+      </div>
+      <div class="backward">
+        <figure data-enter="34 0 0.00"><div><img class="thought" src="prototypes/kanana-03/assets/thought.png" width="246" height="233" alt="Colorful bananas" loading="lazy" decoding="async"><img class="customer" src="prototypes/kanana-03/assets/customer.png" width="126" height="126" alt="" loading="lazy" decoding="async"></div><figcaption>consumer<b>cog change</b></figcaption></figure>
+        <figure data-enter="34 0 0.07"><div><img class="pos" src="prototypes/kanana-03/assets/pos.png" width="196" height="196" alt="" loading="lazy" decoding="async"></div><figcaption>POS<b>Market activate</b></figcaption></figure>
+        <figure data-enter="34 0 0.14"><div><img class="fleet" src="prototypes/kanana-03/assets/fleet.png" width="365" height="138" alt="" loading="lazy" decoding="async"></div><figcaption>Transportation<b>Policy support</b></figcaption></figure>
+        <figure data-enter="34 0 0.21"><div><img class="belt" src="prototypes/kanana-03/assets/belt.png" width="209" height="134" alt="" loading="lazy" decoding="async"></div><figcaption>Transpotation chain<b>Multi-standard</b></figcaption></figure>
+        <figure data-enter="34 0 0.28"><div><img class="field-color" src="prototypes/kanana-03/assets/field-color.png" width="382" height="333" alt="" loading="lazy" decoding="async"></div><figcaption>colorful banana field<b>colorful banana</b></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <main id="scene" aria-label="KANANA, scene 04">
+    <article>
+      <header><strong>KANANA</strong><span>04 &nbsp; / &nbsp; Banana Lives Forever</span></header>
+      <h1 aria-label="Banana Lives Forever">
+        <!-- Original Figma stacking order. Every SVG uses the same 1920 × 1080 coordinates. -->
+        <span class="fruit" aria-hidden="true">
+          <img src="prototypes/kanana-04/assets/banana-452.svg" alt="" data-start="0.15" data-x="18" data-y="22">
+          <img src="prototypes/kanana-04/assets/banana-449.svg" alt="" data-start="-0.32" data-x="28" data-y="-8">
+          <img src="prototypes/kanana-04/assets/banana-450.svg" alt="" data-start="0.26" data-x="-12" data-y="32">
+          <img src="prototypes/kanana-04/assets/banana-453.svg" alt="" data-start="0.43" data-x="0" data-y="18">
+          <img src="prototypes/kanana-04/assets/banana-451.svg" alt="" data-start="0.36" data-x="19" data-y="18">
+        </span>
+        <span class="type" aria-hidden="true">
+          <img src="prototypes/kanana-04/assets/ban.svg" alt="" data-start="0.07" data-x="-22" data-y="0">
+          <img src="prototypes/kanana-04/assets/ana.svg" alt="" data-start="0.21" data-x="-12" data-y="24">
+          <img src="prototypes/kanana-04/assets/lives-forever.svg" alt="" data-start="0.52" data-x="0" data-y="12">
+        </span>
+      </h1>
+      <footer aria-hidden="true"><span>Scroll to assemble ↓</span></footer>
+    </article>
+  </main>
+
+  <section id="system" aria-label="KANANA, scene 05">
+    <header><strong>KANANA</strong><span>05 &nbsp; / &nbsp; Who Can Change the System?</span></header>
+    <div class="stakeholders">
+      <div class="network-stage">
+        <svg viewBox="-25 -65 950 980" role="img" aria-label="KANANA stakeholder network and systemic impact groups" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+      <div class="research">
+        <div class="question">
+          <h2>How do we influence these people so they influence system over time?</h2>
+          <p>There is an impact on some groups of people, and these groups of people will gradually interact with each other in the system.</p>
+          <p>We try to build links between them, and a domino effect occurs.</p>
+        </div>
+        <div class="outreach"></div>
+        <div class="influence">
+          <div>
+            <h3>KANANA can link directly</h3>
+            <p><b>KANANA → consumer → sellor</b>Changing consumer perceptions through communication</p>
+            <p>Responding to market demand<br>Influenced by the upstream supply side</p>
+            <p><b>KANANA → grower → spreader</b>Learn about the status of growers<br>Spreading their stories</p>
+            <p>Generate stories with communication value</p>
+          </div>
+          <div>
+            <h3>Indirectly connecting with</h3>
+            <p><b>consumer → NGO<br>grower → NGO</b>Focus on human-related dilemmas<br>Focus on species-related dilemmas</p>
+            <p><b>KANANA → expert</b>With our knowledge of growers and the current state of growing<br>Impressing with professionalism</p>
+          </div>
+          <div>
+            <h3>Middle and Back Influencers<br>Interactive links</h3>
+            <p><b>expert → investor</b>Experts and communicators add further support through changes on the sales</p>
+            <p><b>investor → middle man</b>Investor Influence<br>Intermediary Selection</p>
+            <p><b>middle man → sellor</b>Intermediary Influence<br>Consumer Choice</p>
+            <p><b>government</b>Can intervene at any moment<br>make a significant impact</p>
+          </div>
+        </div>
+        <div class="impact">
+          <h2>Various systemic impact groups<br>Distance from us</h2>
+          <p>To get there, we found people in specific demographics who could be directly influenced by linking to them</p>
+          <p>The different shapes and sizes of the shadows show the number of related people in the group, and the position of the circles indicate the ease of linking to us.</p>
+          <p>The ones with darker colors and larger circles are the ones we were able to link to, and for those we began our design intervention</p>
+          <div class="impact-key"></div>
+        </div>
+      </div>
+    </div>
+    <div class="strategies">
+      <h2>Specific design elements</h2>
+      <div class="activities">
+        <figure><img src="prototypes/kanana-05/assets/bananas.png" alt=""><figcaption><b>Spreading on base of KANANA</b></figcaption><b>WeChat Public</b></figure>
+        <figure><img src="prototypes/kanana-05/assets/plant.png" alt=""><figcaption>Hands-on growing experience</figcaption><span>Banana tree planting</span></figure>
+        <figure><img src="prototypes/kanana-05/assets/workshop.png" alt=""><figcaption>Dissemination of offline activities</figcaption><span>Organize Tasting Related Workshops</span></figure>
+        <figure><img src="prototypes/kanana-05/assets/experts.png" alt=""><figcaption>Links to experts in other fields</figcaption><span>Banana Crisis Conversation</span></figure>
+        <figure><img src="prototypes/kanana-05/assets/conversation.png" alt=""><figcaption>offline experiment</figcaption><span>Fruit Shop Blitz Test</span></figure>
+        <figure><img src="prototypes/kanana-05/assets/lalaport.png" alt="LaLaport Fukuoka"><figcaption>link banana system</figcaption><span>Links lalaport and Kaitai Fish</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="action" class="essay" aria-label="KANANA, scene 06">
+    <header><strong>KANANA</strong><span>06 &nbsp; / &nbsp; KANANA in Action</span></header>
+    <div class="montage articles" data-assembly>
+      <img class="article" src="prototypes/kanana-06/assets/article.jpg" width="818" height="972" alt="香蕉与拉美文学（一）：卡门·莱拉" loading="lazy" decoding="async" data-enter="0 20">
+      <img class="red" src="prototypes/kanana-06/assets/red.jpg" width="674" height="1080" alt="KANANA illustrated post about Latin America" loading="lazy" decoding="async" data-enter="-42 -65 .08">
+      <img class="pink" src="prototypes/kanana-06/assets/pink.jpg" width="1328" height="1080" alt="A history of bananas in Southeast Asia" loading="lazy" decoding="async" data-enter="-65 76 .15">
+      <img class="questions" src="prototypes/kanana-06/assets/questions.jpg" width="1056" height="1080" alt="KANANA online spread — a questionnaire about bananas" loading="lazy" decoding="async" data-enter="78 -68 .23">
+    </div>
+    <div class="montage planting-story" data-assembly>
+      <img class="seedling" src="prototypes/kanana-06/assets/seedling.jpg" width="674" height="1080" alt="The team with the first banana plant" loading="lazy" decoding="async" data-enter="-28 0">
+      <img class="first-stop" src="prototypes/kanana-06/assets/first-stop.jpg" width="386" height="1080" alt="The plant grows" loading="lazy" decoding="async" data-enter="0 22 .07">
+      <img class="second-stop" src="prototypes/kanana-06/assets/second-stop.jpg" width="588" height="710" alt="The next planting stage" loading="lazy" decoding="async" data-enter="0 -25 .14">
+      <img class="last-stop" src="prototypes/kanana-06/assets/last-stop.jpg" width="704" height="1080" alt="A new banana seedling" loading="lazy" decoding="async" data-enter="36 0 .22">
+      <img class="planting" src="prototypes/kanana-06/assets/planting.jpg" width="896" height="380" alt="planting a bananan tree" loading="lazy" decoding="async" data-enter="0 28 .30">
+    </div>
+  </section>
+
+  <section id="experiment" class="essay" aria-label="KANANA, scene 07">
+    <header><strong>KANANA</strong><span>07 &nbsp; / &nbsp; The Fruit Shop Experiment</span></header>
+    <div class="shop-paper">
+      <h2 data-enter="-20 0">KANANA Fruit Shop Blitz Action</h2>
+      <div class="test">
+        <img class="shops" src="prototypes/kanana-07/assets/shops.png" width="880" height="664" alt="Two fruit shops on Anshan Road — 金果园 and 果咖" loading="lazy" decoding="async" data-enter="-40 15">
+        <div>
+          <div class="exchange" data-enter="0 18">
+            Influencing consumer choice<br>Limiting consumer behavior
+            <div><span>fruit shop</span>
+              <svg viewBox="0 0 120 70" aria-hidden="true" data-enter="0 0 .13 arrows">
+                <path d="M3 16H115L102 3M115 16L102 29"/>
+                <path d="M117 54H5L18 41M5 54L18 67"/>
+              </svg>
+              <span>consumer</span>
+            </div>
+            Influencing Fruit Selection in Fruit Stores
+          </div>
+          <p data-enter="0 14">We wanted to conduct an experiment to test how consumer demand is reflected to the producer/transporter, led by the fruit store.</p>
+          <p data-enter="0 14">We asked the owner of the fruit store several times to instill in him the idea that the market wants a variety of bananas, and to see if and how often they would adjust to this demand.</p>
+        </div>
+      </div>
+      <div class="guide">
+        <h2 data-enter="20 0">KANANA Fruit Shop Blitz Action guide</h2>
+        <p data-enter="0 25">Group Announcement📢📢📢📢📢:<br>Family! We're conducting a banana-related experiment. We'd love it if you guys could head over to the two fruit stores on Anshan Road sometime this week and ask them if they have any niche banana varieties such as red banana/plantain/imperial banana.</p>
+        <p data-enter="0 20">The answer you get will probably (very likely) be no, and that's okay! Hopefully you can make further inquiries about the possibility of stocking some related products in the future.<br>We would like to explore if this format will affect the logic of the vendors' stocking.<br>Thank you dear family members✌️✌️✌️ you are VVVVVVIP subscribers of Banana King!🥰</p>
+        <table data-enter="0 0 0 wipe" aria-label="Visit schedule" lang="zh">
+          <thead><tr><th></th><th>4/22<span>（周二）</span></th><th>4/23<span>（周三）</span></th><th>4/24<span>（周四）</span></th><th>4/25<span>（周五）</span></th><th>4/26<span>（周六）</span></th></tr></thead>
+          <tbody><tr><th>上午</th><td>XXX</td><td></td><td></td><td></td><td></td></tr>
+          <tr><th>下午</th><td>gwy</td><td>fjy</td><td>gzx</td><td>kjy</td><td>yxz</td></tr>
+          <tr><th>晚上</th><td>mzc</td><td>zdq</td><td>jjt</td><td>gwy</td><td>gh</td></tr></tbody>
+        </table>
+      </div>
+      <div class="messages">
+        <img class="responses" src="prototypes/kanana-07/assets/responses.png" width="750" height="172" alt="KANANA水果店刺客行动 刺客反馈" loading="lazy" decoding="async" data-enter="30 0">
+        <blockquote data-enter="-30 18"><img class="avatar1" src="prototypes/kanana-07/assets/avatar1.png" width="153" height="152" alt="" loading="lazy" decoding="async"><p>Went to Golden Orchard 🍌 and the owner had strong words! 💢 Said red bananas and empire bananas are not good 🤮<br>They've sold them before and they don't sell well 🙄</p></blockquote>
+        <blockquote data-enter="30 18"><img class="avatar2" src="prototypes/kanana-07/assets/avatar2.png" width="153" height="153" alt="" loading="lazy" decoding="async"><p>Went to ask if they had empire plantains 🍌 the owner recommended strawberry specials 🍓<br>Then I left 🚶</p></blockquote>
+        <blockquote data-enter="-30 18"><img class="avatar3" src="prototypes/kanana-07/assets/avatar3.png" width="153" height="152" alt="" loading="lazy" decoding="async"><p>Goga says sometimes it goes into the basho 🍌🟢<br>Ahhhhhh! I asked the Golden Orchard if they had red bananas 🍌🔴 the owner's wife said they used to have them but no one bought them 🙄 they just stopped coming in!<br>Just don't go in, I bought apple bananas!</p></blockquote>
+        <blockquote data-enter="30 18"><img class="avatar4" src="prototypes/kanana-07/assets/avatar4.png" width="153" height="153" alt="" loading="lazy" decoding="async"><p>Went to the fruit cafe and the owner said he usually gets in that one kind of banana 🍌, the Dole Philippine one 🇵🇭, now you can only see that regular banana</p></blockquote>
+        <blockquote data-enter="-30 18"><img class="avatar5" src="prototypes/kanana-07/assets/avatar5.png" width="153" height="153" alt="" loading="lazy" decoding="async"><p>I just went to Golden Orchard.<br>I also bought apple bananas.<br>I don't think there are any red bananas, king plantains or plantains at the moment.</p></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-label="KANANA, scene 08">
+    <header><strong>KANANA</strong><span>08 &nbsp; / &nbsp; A Banana Community</span></header>
+    <div class="community-paper">
+      <!-- 19 · Invitation -->
+      <div class="letters">
+        <img class="invitation" src="prototypes/kanana-08/assets/invitation.png" alt="KANANA Invitation" data-drift="-20,36">
+        <img class="artists" src="prototypes/kanana-08/assets/artists.png" alt="We connect with several artist" data-drift="-42,34">
+        <img class="street" src="prototypes/kanana-08/assets/street.png" alt="Street photograph and artist correspondence" data-drift="-16,44">
+        <img class="students" src="prototypes/kanana-08/assets/students.png" alt="Anthropology conversation transcript" data-drift="16,52">
+        <img class="talk" src="prototypes/kanana-08/assets/talk.png" alt="Talking to fellow anthropology students" data-drift="-18,25">
+        <img class="letter" src="prototypes/kanana-08/assets/letter.png" alt="Invitation to discuss banana diversity" data-drift="36,42">
+        <img class="network" src="prototypes/kanana-08/assets/network.png" alt="TR4 Global Network" data-drift="24,15">
+        <img class="mail" src="prototypes/kanana-08/assets/mail.png" alt="Send mail to similar organizations" data-drift="34,25">
+      </div>
+
+      <!-- 20 · Banana Tasting -->
+      <div class="workshop">
+        <div class="playbill">
+          <img class="journey" src="prototypes/kanana-08/assets/journey.png" alt="香蕉旅行" data-drift="-12,24">
+          <img class="year" src="prototypes/kanana-08/assets/year.png" alt="2024" data-drift="0,36">
+          <img class="costume" src="prototypes/kanana-08/assets/costume.png" alt="Participant in banana costume" data-drift="6,-34">
+          <img class="heading" src="prototypes/kanana-08/assets/heading.png" alt="KANANA Banana Tasting" data-drift="-18,14">
+        </div>
+        <img class="poster" src="prototypes/kanana-08/assets/poster.png" alt="Workshop graphic strips" data-drift="38,-15">
+        <div class="activities">
+          <div><img class="bloom" src="prototypes/kanana-08/assets/bloom.png" alt="" data-drift="0,16"><img class="lecture" src="prototypes/kanana-08/assets/lecture.png" alt="Banana Crisis Lecture Hall, 15 minutes" data-drift="22,26"></div>
+          <div><img class="bloom" src="prototypes/kanana-08/assets/bloom.png" alt="" data-drift="0,16"><img class="tasting" src="prototypes/kanana-08/assets/tasting.png" alt="Banana Tasting Contest, 15 minutes" data-drift="22,26"></div>
+          <div><img class="bloom" src="prototypes/kanana-08/assets/bloom.png" alt="" data-drift="0,16"><img class="craft" src="prototypes/kanana-08/assets/craft.png" alt="The Great Banana Craft, 40 minutes" data-drift="22,26"></div>
+          <div><img class="bloom" src="prototypes/kanana-08/assets/bloom.png" alt="" data-drift="0,16"><img class="bookmarks" src="prototypes/kanana-08/assets/bookmarks.png" alt="Banana Bookmarks, unlimited" data-drift="22,26"></div>
+        </div>
+      </div>
+      <div class="garden" aria-hidden="true">
+        <img class="tree" src="prototypes/kanana-08/assets/tree.png" alt="" data-drift="0,64">
+        <img class="grove" src="prototypes/kanana-08/assets/grove.png" alt="" data-drift="0,40">
+        <img class="shoots" src="prototypes/kanana-08/assets/shoots.png" alt="" data-drift="0,54">
+        <img class="grove" src="prototypes/kanana-08/assets/grove.png" alt="" data-drift="0,36">
+        <img class="shoots" src="prototypes/kanana-08/assets/shoots.png" alt="" data-drift="0,46">
+        <img class="tree" src="prototypes/kanana-08/assets/tree.png" alt="" data-drift="0,76">
+      </div>
+
+      <!-- 21 · More Activities -->
+      <div class="outreach">
+        <img class="influence" src="prototypes/kanana-08/assets/influence.png" alt="More influence" data-drift="-30,28">
+        <img class="crowd" src="prototypes/kanana-08/assets/crowd.png" alt="" data-drift="0,42">
+        <img class="connection" src="prototypes/kanana-08/assets/connection.png" alt="More connection" data-drift="26,46">
+        <img class="slices" src="prototypes/kanana-08/assets/slices.png" alt="Banana slices" data-drift="14,64">
+        <img class="truck" src="prototypes/kanana-08/assets/truck.png" alt="More activities — a green truck carrying different banana varieties" data-drift="-150,12">
+      </div>
+    </div>
+  </section>
+  <section id="next" class="essay" aria-label="KANANA, scene 09">
+    <header><strong>KANANA</strong><span>09 &nbsp; / &nbsp; The Next Banana</span></header>
+    <div class="closing">
+      <div>
+        <img class="note" src="prototypes/kanana-09/assets/note.png" width="751" height="382" alt="We hope when picking up bananas, when you peel them off, when you taste their flavor, you'll be reminded of bananas in small and large, colorful vignettes." loading="lazy" decoding="async" data-enter="0 18">
+        <img class="support" src="prototypes/kanana-09/assets/support.png" width="751" height="138" alt="Please support the banana family time to time!" loading="lazy" decoding="async" data-enter="0 16 .12">
+      </div>
+      <img class="qr" src="prototypes/kanana-09/assets/qr.png" width="564" height="564" alt="The original KANANA QR code on peeled bananas" loading="lazy" decoding="async" data-enter="0 25 .2">
+    </div>
+    <a href="kanana.html">← Back to KANANA</a>
+  </section>
+</body>
+</html>

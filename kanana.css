@@ -212,8 +212,38 @@ figcaption,
 /* ──────────────────────────────────────────────────────────
    6. PRESENTATION ARCHIVE
    01.png — full-width lead image (like a cover slide)
-   02–22.png — 3-column grid (21 images, 7 rows)
+   02–22.png — responsive grid
 ────────────────────────────────────────────────────────── */
+
+.story-entry {
+  margin: var(--section-gap) var(--pad-h) 0;
+  padding-block: clamp(2rem, 4vw, 4rem);
+  border-block: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  scroll-margin-top: 5rem;
+}
+
+.story-entry .ps-text { gap: 0.5rem; }
+
+.story-entry h2 {
+  font-size: clamp(1.35rem, 2.4vw, 2.4rem);
+  font-weight: 300;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.story-link {
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+  text-decoration-thickness: 1px;
+}
+
+.story-link:hover { text-decoration-thickness: 2px; }
 
 /* Text intro above the images */
 .ps--archive .ps-text {
@@ -230,12 +260,41 @@ figcaption,
   height: auto;
 }
 
-/* 3-column grid for remaining slides */
-.archive-grid-3 {
+.archive-stack {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--img-gap);
   margin-top: var(--img-gap);
+}
+
+@media (max-width: 1023px) {
+  .archive-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 639px) {
+  .archive-stack { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Keep the edges of each slide visible on hover. */
+.archive-stack .gallery-img-wrap:hover img { transform: none; }
+
+/* Visible by default; JavaScript opts individual slides into one-time reveals. */
+.archive-stack > .gallery-img-wrap {
+  transition: opacity 680ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 680ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.archive-stack > .archive-slide-pending {
+  opacity: 0;
+  transform: translateY(20px) scale(0.985);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .archive-stack > .gallery-img-wrap {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 
@@ -444,11 +503,6 @@ figcaption,
     font-size: clamp(3.5rem, 9vw, 7rem);
   }
 
-  /* 3-col archive → 2-col on tablet */
-  .archive-grid-3 {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   /* Workshop stays as a 2x2 documentary grid on tablet */
   .workshop-grid-4 {
     grid-template-columns: repeat(2, 1fr);
@@ -471,8 +525,7 @@ figcaption,
 
   .ps-text { max-width: 100%; }
 
-  /* All grids → 2-col on mobile */
-  .archive-grid-3,
+  /* Workshop retains its two-column layout on mobile. */
   .workshop-grid-4 {
     grid-template-columns: repeat(2, 1fr);
   }

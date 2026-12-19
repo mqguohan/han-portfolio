@@ -52,14 +52,22 @@
     </section>
 
 
+    <section class="story-entry" id="story">
+      <div class="ps-text">
+        <h2>KANANA — Interactive Visual Story</h2>
+        <p>Explore the project through an interactive visual narrative.</p>
+      </div>
+      <a class="story-link" href="kanana-story.html">Explore the Story ↗</a>
+    </section>
+
     <!-- ══════════════════════════════════════════════
          01 · PRESENTATION ARCHIVE
          22 slides total:
            01.png — full-width lead (cover / opening slide)
-           02–22.png — 3-column grid (21 images, 7 rows)
+           02–22.png — responsive grid in slide order
          Click any image to open the lightbox.
     ══════════════════════════════════════════════ -->
-    <section class="ps ps--archive reveal">
+    <section class="ps ps--archive">
       <div class="ps-header">
         <span class="ps-num">01</span>
         <h2 class="ps-title">Presentation Archive</h2>
@@ -74,8 +82,8 @@
         <img src="assets/kanana/images/01.png" alt="KANANA presentation slide 01" loading="lazy" />
       </div>
 
-      <!-- Slides 02–22 — 3-column grid -->
-      <div class="archive-grid-3 reveal" style="--delay: 0.07s">
+      <!-- Slides 02–22 reveal individually in reading order. -->
+      <div class="archive-stack">
         <div class="gallery-img-wrap"><img src="assets/kanana/images/02.png" alt="KANANA slide 02" loading="lazy" /></div>
         <div class="gallery-img-wrap"><img src="assets/kanana/images/03.png" alt="KANANA slide 03" loading="lazy" /></div>
         <div class="gallery-img-wrap"><img src="assets/kanana/images/04.png" alt="KANANA slide 04" loading="lazy" /></div>
@@ -226,6 +234,45 @@
 
   <!-- Shared: scroll-reveal observer (handles pages without intro) -->
   <script src="script.js"></script>
+
+  <!-- Archive slides reveal independently; cover and other sections are unchanged. -->
+  <script>
+    (function () {
+      const slides = document.querySelectorAll('.archive-stack > .gallery-img-wrap');
+      if (!('IntersectionObserver' in window) || !window.matchMedia) return;
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (motion.matches) return;
+
+      let observer;
+      const showAll = () => {
+        slides.forEach(slide => slide.classList.remove('archive-slide-pending'));
+        if (observer) observer.disconnect();
+      };
+
+      try {
+        observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.remove('archive-slide-pending');
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: 0, rootMargin: '0px 0px -20px 0px' });
+
+        slides.forEach(slide => {
+          slide.classList.add('archive-slide-pending');
+          observer.observe(slide);
+        });
+        if (motion.addEventListener) {
+          motion.addEventListener('change', event => {
+            if (event.matches) showAll();
+          });
+        }
+      } catch (error) {
+        // An unavailable observer must never leave the archive hidden.
+        showAll();
+      }
+    })();
+  </script>
 
   <!-- Page-specific: lightbox -->
   <script>

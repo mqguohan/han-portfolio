@@ -434,6 +434,10 @@ body.intro-active {
   padding-top: 0.2rem;
 }
 
+.about-text:not(:last-of-type) {
+  margin-bottom: 1em;
+}
+
 .about-text {
   font-size: clamp(0.875rem, 1.2vw, 1rem);
   font-weight: 300;
@@ -467,7 +471,7 @@ body.intro-active {
   font-size: 0.78rem;
   font-weight: 300;
   color: var(--pink);
-  opacity: 0.6;
+  opacity: 0.9;
   line-height: 1.45;
 }
 

@@ -1,0 +1,98 @@
+#system {
+  background: white;
+  color: #101210;
+  --stage: 100svh;
+  --reading: 100svh;
+}
+#system header { min-height: 5rem; background: #f9f8ed; }
+#system .stakeholders {
+  display: grid;
+  grid-template-columns: 62% 35%;
+  gap: 3%;
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 5% 0 2%;
+  align-items: start;
+}
+#system .network-stage {
+  position: sticky;
+  top: 0;
+  height: var(--stage);
+  background: white;
+  z-index: 1;
+}
+#system svg { width: 100%; height: 100%; display: block; }
+#system svg text { font-family: Arial, sans-serif; font-weight: bold; text-anchor: middle; }
+#system .research { font-size: clamp(1rem, 1.24vw, 1.25rem); line-height: 1.38; }
+#system h2, #system h3 { margin: 0 0 1.5rem; line-height: 1.06; letter-spacing: -.035em; }
+#system h2 { font-size: clamp(2rem, 3.55vw, 4.25rem); }
+#system h3 { font-size: clamp(1.6rem, 2.4vw, 2.75rem); }
+#system .question, #system .influence > div, #system .impact {
+  padding: calc(var(--reading) * .17) 0;
+}
+#system .question { min-height: calc(var(--reading) * .85); }
+#system p { margin: 0 0 1em; }
+#system .research b { display: block; margin-bottom: .25em; }
+#system .outreach p, #system .impact-key p { border-left: .45em solid var(--ink); padding-left: 1em; }
+#system .outreach p { margin-bottom: max(2rem, calc(var(--reading) * .09)); }
+#system .outreach b { font-size: 1.35em; }
+#system .outreach small { display: block; font-size: .94em; margin-top: .5em; color: #42594d; }
+#system .influence h3:before {
+  content: ''; display: block; width: 3.5em; margin-bottom: .55em;
+  border-top: 4px solid #5bafaa;
+}
+#system .influence div:nth-child(2) h3:before { border-top: 4px dotted #afd1aa; }
+#system .influence div:nth-child(3) h3:before { border-top: 4px dashed #d9e1a9; }
+#system .impact-key { margin-top: 2.5em; }
+#system .strategies { margin: auto; max-width: 1600px; padding: 6svh 4% 13svh; }
+#system .activities {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  position: relative;
+  margin-top: 6svh;
+  font-size: clamp(.9rem, 1.2vw, 1.3rem);
+  text-align: center;
+}
+#system .activities:before {
+  content: ''; position: absolute; top: 50%; width: 100%;
+  border-top: 8px double #a6d78d; transform: translateY(-50%) scaleX(var(--line,1)); transform-origin: left;
+}
+#system figure {
+  display: grid; position: relative; margin: 0; padding: 0 4%;
+  grid-template-rows: 10rem 5rem 5rem 10rem;
+  justify-items: center; align-items: center;
+}
+#system figure img { position: static; width: 95%; height: 9rem; object-fit: contain; }
+#system figure > :last-child { grid-row: 4; align-self: end; }
+#system figure:before {
+  content: ''; position: absolute; top: 55%; height: 30%; border-left: 2px dashed #86957a;
+}
+#system figure:after {
+  content: ''; position: absolute; top: 84%; width: .7rem; height: .7rem;
+  border-radius: 50%; background: #86957a;
+}
+#system figure:nth-child(even) img { grid-row: 4; }
+#system figure:nth-child(even) figcaption { grid-row: 3; }
+#system figure:nth-child(even) > :last-child { grid-row: 1; align-self: start; }
+#system figure:nth-child(even):before { top: 15%; }
+#system figure:nth-child(even):after { top: 14%; }
+@media (max-width: 800px) and (orientation: portrait) {
+  #system { --stage: min(100vw, 50svh); --reading: calc(100svh - var(--stage)); }
+  #system .stakeholders { display: block; padding: 0; }
+  #system .research { padding: 0 7%; }
+  #system .question { padding-top: 4svh; }
+  #system svg text:not([font-size="48"]) { font-size: 29px; }
+}
+@media (max-width: 960px) {
+  #system .activities { grid-template-columns: 100%; text-align: left; }
+  #system .activities:before { left: 50%; top: 0; height: 100%; width: 0; border: none;
+    border-left: 7px double #a6d78d; transform: translateX(-50%) scaleY(var(--line,1)); transform-origin: top; }
+  #system .activities figure { grid-template-columns: 44% 44%; gap: .5rem 12%; padding: 1.3rem 0;
+    grid-template-rows: 6rem auto; text-align: center; }
+  #system .activities figure img { grid-row: 1; height: 6rem; }
+  #system .activities figure figcaption { grid-row: 2; align-self: start; }
+  #system .activities figure > :last-child { grid-row: 1 / 3; grid-column: 2; align-self: center; }
+  #system .activities figure:nth-child(even) > :last-child { grid-column: 1; }
+  #system .activities figure:before { display: none; }
+  #system .activities figure:after { top: 50%; left: calc(50% - .35rem); }
+}
